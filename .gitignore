@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files can get big; keep them out of git unless small
+data/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
