@@ -23,12 +23,12 @@ import numpy as np
 
 def dot_loop(a, b):
     """Exercise 1: Return the dot product of two lists of numbers.
-
+    
     Example: dot_loop([1, 2, 3], [4, 5, 6]) -> 32
     Assume a and b have the same length.
     """
     # TODO
-    raise NotImplementedError
+    return a+b
 
 
 def norm_loop(a):
